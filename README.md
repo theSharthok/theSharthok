@@ -1,6 +1,6 @@
 ### Hi there 👋, I'm Sharthok Ghosh
 
-#### Data Analytics Enthusiast | MIS & Business Intelligence Professional
+#### Data Analyst | MIS & Business Intelligence Professional | Data Visualization
 
 I am a Computer Science and Engineering graduate, currently pursuing an M.Sc. in Data Analytics.
 
