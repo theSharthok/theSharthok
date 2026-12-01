@@ -1,10 +1,17 @@
-### Hi there 👋, this is Sharthok
-#### Data Analysis Enthusiast
+### Hi there 👋, I'm Sharthok Ghosh
+#### Data Analytics Enthusiast | MIS & Business Intelligence Professional
 
-I am interested to working with various environments and tools of data analysis. And also keen to learned about emerging technology related to it.
+I am a Computer Science and Engineering graduate, currently pursuing an M.Sc. in Data Analytics.
 
-Skills: Power Query / Pivot Tables / DAX / Data Modeling / ETL
+I have over 2.5 years of professional experience in Management Information Systems (MIS), reporting, and data analysis. I am interested in working with different data analytics tools and technologies to transform data into meaningful insights and solve real-world business problems.
 
+I enjoy exploring data analysis, business intelligence, machine learning, and emerging technologies. I am continuously learning and working on projects related to data analytics and visualization.
+
+### Skills:
+SQL / Python / Power BI / Tableau / Excel / Power Query / Pivot Tables / DAX / Data Modeling / ETL / Data Visualization / RDBMS
+
+### Tools:
+Jupyter Notebook / MySQL / SQL Server / GitHub
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/theSharthok)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/sharthok-ghosh-706741275//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://sites.google.com/view/sharthok32/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/kaggle.svg' alt='kaggle' height='40'>](https://www.kaggle.com/thesharthok)  
 
