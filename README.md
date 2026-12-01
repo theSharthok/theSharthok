@@ -1,17 +1,20 @@
 ### Hi there 👋, I'm Sharthok Ghosh
+
 #### Data Analytics Enthusiast | MIS & Business Intelligence Professional
 
 I am a Computer Science and Engineering graduate, currently pursuing an M.Sc. in Data Analytics.
 
-I have over 2.5 years of professional experience in Management Information Systems (MIS), reporting, and data analysis. I am interested in working with different data analytics tools and technologies to transform data into meaningful insights and solve real-world business problems.
+I have over 2.5 years of professional experience in Management Information Systems (MIS), reporting, and data analysis. I am passionate about working with data analytics tools and technologies to transform raw data into meaningful insights and develop solutions for real-world business challenges.
 
-I enjoy exploring data analysis, business intelligence, machine learning, and emerging technologies. I am continuously learning and working on projects related to data analytics and visualization.
+My interests include data analysis, business intelligence, machine learning, and emerging technologies. I enjoy exploring real-world datasets, building analytical projects, and continuously improving my skills in data analytics and visualization.
 
 ### Skills:
+
 SQL / Python / Power BI / Tableau / Excel / Power Query / Pivot Tables / DAX / Data Modeling / ETL / Data Visualization / RDBMS
 
 ### Tools:
-Jupyter Notebook / MySQL / SQL Server / GitHub
+
+Jupyter Notebook / Microsoft SQL Server (MSSQL) / MySQL / GitHub
 
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/theSharthok)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/https://www.linkedin.com/in/sharthok-ghosh-706741275//)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://sites.google.com/view/sharthok32/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/kaggle.svg' alt='kaggle' height='40'>](https://www.kaggle.com/thesharthok)  
